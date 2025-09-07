@@ -1,0 +1,4 @@
+PatronID,Name,Address,OverdueFine
+"1234567","Jane Doe","123 Main St, Springfield","12.50"
+"2345678","John Smith","456 Oak Ave","0.00"
+"3456789","Ana María","789 Pine Blvd","3.25"
